@@ -3156,6 +3156,17 @@ body.dark-mode .nav-dropdown-menu { background: rgba(10,22,40,.97); border-color
     <div class="section-inner">
       <div class="entry-card">
         <button class="entry-toggle" onclick="toggleEntry(this)">
+          <span class="entry-year">2026</span>
+          <div class="entry-title-col">
+            <div class="entry-title">CellForge</div>
+            <div class="entry-subtitle">Drag-and-drop cell electrophysiology and vessel-network simulator in the browser (TypeScript / React)</div>
+          </div>
+          <span class="chevron-xs">▼</span>
+        </button>
+        <div class="entry-body"><div class="entry-inner"><div class="entry-abstract">A drag-and-drop cell electrophysiology simulator that runs entirely in the browser. Cells are built by dragging ion channels, pumps, exchangers, receptors and ER/SR stores onto the membrane, each from a published model (Hodgkin &amp; Huxley 1952; Silva et al. 2007; Kapela et al. 2008, 2009; Moshkforoush et al. 2020), and the resting potential is solved from the channels, never fixed. Cells couple through gap junctions (endothelium, smooth muscle, pericytes) and scale up to vessel networks drawn in 2D or generated in 3D, solved lumped (as in the Tsoukias lab's Multiscale model), one cell per node, or cell by cell, with a look inside each vessel to change its cells one at a time. Protocols: current and voltage clamp, I–V families, parameter sweeps, threshold finding, drugs (IC50 block) and bath changes with washout. Analysis: least-squares fitting to recordings (CSV or Axon ABF) with 95% confidence intervals and a global CMA-ES search, PRCC and Sobol sensitivity analysis, bifurcation diagrams by pseudo-arclength continuation (folds, Hopf points, periodic orbits), and stochastic channel gating. Custom components via a template wizard or an equation editor with unit checking; CellML and SBML import, and CellML 2.0, SBML, MATLAB and Python export. Simple mode, a guided tour and 14 lessons for teaching. Validated against MATLAB implementations, libRoadRunner and the published Moshkforoush 2020 code. All computation runs client-side — no data transmitted.</div><div class="entry-link-row"><a class="entry-link" href="https://dthornz.github.io/cellforge-web/" target="_blank">🔬 Open CellForge</a></div></div></div>
+      </div>
+      <div class="entry-card">
+        <button class="entry-toggle" onclick="toggleEntry(this)">
           <span class="entry-year">2020–2024</span>
           <div class="entry-title-col">
             <div class="entry-title">Aortic Valve Calcification Prediction Model</div>

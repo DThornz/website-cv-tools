@@ -991,6 +991,36 @@ J_ij = ∂f/∂pⱼ|xᵢ            # numerical Jacobian (ε=1e-7)
     </div>
   </div>
 
+  <!-- ══ PROJECT: CellForge ════════════════════ -->
+  <div class="proj-card" data-tags="code bio cardio sim edu"
+    data-title="CellForge"
+    data-subtitle="Live · dthornz.github.io/cellforge-web · 2026"
+    data-year="2026"
+    data-desc="A drag-and-drop cell electrophysiology simulator that runs entirely in the browser. Cells are built by dragging ion channels, pumps, exchangers, receptors and ER/SR stores onto the membrane, each from a published model (Hodgkin &amp; Huxley 1952; Silva et al. 2007; Kapela et al. 2008, 2009; Moshkforoush et al. 2020), and the resting potential is solved from the channels, never fixed. Cells couple through gap junctions (endothelium, smooth muscle, pericytes) and scale up to vessel networks drawn in 2D or generated in 3D, solved lumped (as in the Tsoukias lab's Multiscale model), one cell per node, or cell by cell, with a look inside each vessel to change its cells one at a time."
+    data-desc2="Protocols: current and voltage clamp, I–V families, parameter sweeps, threshold finding, drugs (IC50 block) and bath changes with washout. Analysis: least-squares fitting to recordings (CSV or Axon ABF) with 95% confidence intervals and a global CMA-ES search, PRCC and Sobol sensitivity analysis, bifurcation diagrams by pseudo-arclength continuation (folds, Hopf points, periodic orbits), and stochastic channel gating. Custom components via a template wizard or an equation editor with unit checking; CellML and SBML import, and CellML 2.0, SBML, MATLAB and Python export. Simple mode, a guided tour and 14 lessons for teaching. Validated against MATLAB implementations, libRoadRunner and the published Moshkforoush 2020 code. All computation runs client-side — no data transmitted."
+    data-metrics='[["14","Lessons"],["73,726","Vessels Rendered"],["100%","Client-Side"]]'
+    data-equations="C_m·dV/dt = −Σ I_ion + I_stim        # membrane equation
+I_gap = g_gap·(V_i − V_j)            # gap junction current
+dVol/dt = P_f·A·v_w·(osm_i − osm_o)    # cell volume (water flux)"
+    data-links='[{"text":"🔬 Open CellForge","url":"https://dthornz.github.io/cellforge-web/"}]'
+    data-gallery=""
+    onclick="openModal(this)">
+    <div class="proj-body">
+      <div class="proj-tags">
+        <span class="proj-tag code">Software</span>
+        <span class="proj-tag bio">Biomedical</span>
+      </div>
+      <div class="proj-title">CellForge</div>
+      <div class="proj-desc">Drag-and-drop cell electrophysiology simulator — channels and pumps from published models, coupled cells, vessel networks in 2D/3D, fitting, sensitivity and bifurcation analysis, CellML/SBML exchange.</div>
+      <div class="proj-footer">
+        <span class="proj-year">2026</span>
+        <div class="proj-links">
+          <a class="proj-link" href="https://dthornz.github.io/cellforge-web/" onclick="event.stopPropagation()">Open →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
 </div><!-- /projects-grid -->
 </div><!-- /projects-wrap -->
 
